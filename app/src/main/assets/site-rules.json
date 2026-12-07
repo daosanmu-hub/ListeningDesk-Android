@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "书链 · 听力播放器",
+      "host": "mp.zhizhuma.com",
+      "pagePathPrefix": "/webappv2/audio/",
+      "titleSelector": "title",
+      "dom": [
+        {
+          "selector": "audio[src], audio source[src]",
+          "attribute": "src"
+        }
+      ],
+      "json": []
+    },
+    {
+      "name": "天星教育 · 教辅听力",
+      "host": "www.tesoon.com",
+      "pagePathPrefix": "/resource/detail",
+      "dom": [
+        {
+          "selector": "audio[src], audio source[src]",
+          "attribute": "src",
+          "format": "AUDIO"
+        }
+      ],
+      "json": []
+    },
+    {
+      "name": "思而行 · 音频下载",
+      "host": "www.sierxingjy.com",
+      "pagePathPrefix": "/ypxz",
+      "dom": [
+        {
+          "selector": "a[href*=\"/filedownload/\"]",
+          "attribute": "href",
+          "format": "AUDIO"
+        }
+      ],
+      "json": []
+    },
+    {
+      "name": "山西教育出版社 · 按册听力包",
+      "host": "fuwu.wendao12.com",
+      "pagePathPrefix": "/announcements/134",
+      "dom": [
+        {
+          "selector": "a[href*=\"jiaofu-1258572422.cos.ap-beijing.myqcloud.com/\"][href$=\".zip\" i]",
+          "attribute": "href",
+          "format": "ZIP"
+        }
+      ],
+      "json": []
+    }
+  ]
+}
